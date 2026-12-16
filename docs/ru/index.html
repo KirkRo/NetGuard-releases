@@ -3,53 +3,107 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NetGuard Marine: контроль трафика для спутникового интернета</title>
-<meta name="description" content="NetGuard Marine управляет трафиком Windows на судне, на мобильном модеме и на тарифе за мегабайт. Фоновые загрузки блокируются до начала.">
+<title>NetGuard 2: трафик под контролем на спутниковом интернете</title>
+<meta name="description" content="NetGuard 2 для Windows: блокирует обновления, телеметрию и патчи игр до того, как они потратят дорогой трафик на судне, на модеме и на тарифе за мегабайт.">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/theme.js"></script>
 </head>
 <body>
 
+<nav class="rail" aria-label="Разделы">
+  <a class="brand" href="#top" aria-label="NetGuard 2"><img class="logo" src="../assets/logo.svg" alt=""></a>
+  <a href="#top"><svg class="i"><use href="../assets/icons.svg#gauge"/></svg>Обзор</a>
+  <a href="#features"><svg class="i"><use href="../assets/icons.svg#sliders"/></svg>Возможности</a>
+  <a href="#screens"><svg class="i"><use href="../assets/icons.svg#eye"/></svg>Экраны</a>
+  <a href="#move"><svg class="i"><use href="../assets/icons.svg#swap"/></svg>Переход</a>
+  <a href="#pricing"><svg class="i"><use href="../assets/icons.svg#coin"/></svg>Цены</a>
+  <a href="#faq"><svg class="i"><use href="../assets/icons.svg#question"/></svg>Вопросы</a>
+  <span class="spacer"></span>
+  <a class="get" href="https://github.com/KirkRo/NetGuard-releases/releases/latest/download/NetGuardSetup.exe"><svg class="i"><use href="../assets/icons.svg#down"/></svg>Скачать</a>
+</nav>
+
 <header class="top">
-  <div class="wrap">
-    <a class="brand" href="./">NetGuard Marine</a>
-    <nav class="nav" aria-label="Разделы">
-      <a href="#features">Возможности</a>
-      <a href="#pricing">Цены</a>
-      <a href="https://github.com/KirkRo/NetGuard-releases/releases/latest">Скачать</a>
-      <a class="lang" href="../" hreflang="en" lang="en">EN</a>
-    </nav>
-  </div>
+  <img class="mark" src="../assets/logo.svg" alt="">
+  <a class="name" href="#top">NetGuard 2</a>
+  <span class="chip fact"><span class="light"></span>Windows 10 и 11</span>
+  <span class="chip fact">2,7 МБ</span>
+  <span class="grow"></span>
+  <a class="chip" href="../" hreflang="en" lang="en">EN</a>
+  <button class="icon-btn" type="button" data-theme-toggle aria-label="Тема: ночь или день"><svg class="i moon"><use href="../assets/icons.svg#moon"/></svg><svg class="i sun"><use href="../assets/icons.svg#sun"/></svg></button>
+  <a class="btn primary small" href="https://github.com/KirkRo/NetGuard-releases/releases/latest/download/NetGuardSetup.exe"><svg class="i"><use href="../assets/icons.svg#down"/></svg>Скачать<span class="long">&nbsp;бесплатно</span></a>
 </header>
 
+<nav class="subnav" aria-label="Разделы">
+  <a href="#features"><svg class="i"><use href="../assets/icons.svg#sliders"/></svg>Возможности</a>
+  <a href="#screens"><svg class="i"><use href="../assets/icons.svg#eye"/></svg>Экраны</a>
+  <a href="#move"><svg class="i"><use href="../assets/icons.svg#swap"/></svg>Переход</a>
+  <a href="#pricing"><svg class="i"><use href="../assets/icons.svg#coin"/></svg>Цены</a>
+  <a href="#faq"><svg class="i"><use href="../assets/icons.svg#question"/></svg>Вопросы</a>
+</nav>
+
+<div class="page">
 <main>
-<div class="hero">
+<div class="hero" id="top">
   <div class="wrap">
     <div>
-      <p class="kicker">Windows · спутниковый и лимитный интернет</p>
+      <p class="eyebrow"><svg class="i"><use href="../assets/icons.svg#ship"/></svg>Спутниковый и лимитный интернет</p>
       <h1>Загрузка блокируется <em>до</em> начала.</h1>
-      <p class="lead">NetGuard Marine управляет трафиком Windows на судне, на мобильном модеме и на тарифе
-        за мегабайт. <strong>Обновления Windows, телеметрия, патчи игр и облачная синхронизация</strong>
-        блокируются до того, как потратят ваш лимит, а не считаются после.</p>
+      <p class="lead">NetGuard 2 следит за трафиком Windows на судне, на модеме и на тарифе за мегабайт.
+        <strong>Обновления Windows, телеметрия, патчи игр и облака</strong> перекрываются раньше,
+        чем потратят ваш лимит.</p>
       <div class="ctas">
-        <a class="btn primary" href="https://github.com/KirkRo/NetGuard-releases/releases/latest">Скачать: 30 дней бесплатно</a>
-        <a class="btn" href="#pricing">Цены</a>
+        <a class="btn primary" href="https://github.com/KirkRo/NetGuard-releases/releases/latest/download/NetGuardSetup.exe"><svg class="i"><use href="../assets/icons.svg#down"/></svg>Скачать: 30 дней бесплатно</a>
+        <a class="btn" href="#pricing"><svg class="i"><use href="../assets/icons.svg#coin"/></svg>Цены</a>
       </div>
-      <p class="fine">Windows 10 1809+ x64 · установщик около 3 МБ · без регистрации</p>
+      <div class="facts">
+        <span class="chip">Windows 10 и 11, x64</span>
+        <span class="chip">установщик 2,7 МБ</span>
+        <span class="chip">без регистрации</span>
+      </div>
     </div>
 
-    <div class="ledger" aria-label="Что NetGuard блокирует до загрузки">
-      <div class="ledger-head"><span>Журнал // до загрузки</span><span class="live">сейчас</span></div>
-      <ol>
-        <li><span class="who">svchost <small>· Windows Update</small></span><span class="tag block">БЛОК</span></li>
-        <li><span class="who">svchost <small>· BITS</small></span><span class="tag block">БЛОК</span></li>
-        <li><span class="who">svchost <small>· Delivery Optimization</small></span><span class="tag block">БЛОК</span></li>
-        <li><span class="who">Windows <small>· телеметрия</small></span><span class="tag block">БЛОК</span></li>
-        <li><span class="who">Steam, Epic, EA, Ubisoft <small>· серверы патчей</small></span><span class="tag block">БЛОК</span></li>
-        <li><span class="who">hosts <small>· домены обновлений</small></span><span class="tag block">БЛОК</span></li>
-        <li><span class="who">Облачная синхронизация <small>· по капле</small></span><span class="tag slow">ЛИМИТ</span></li>
-        <li><span class="who">Ваша игра и голосовой чат</span><span class="tag ok">РАЗРЕШЕНО</span></li>
-      </ol>
-      <div class="ledger-foot">Службы блокируются по SID службы: DNS и DHCP в том же svchost продолжают работать.</div>
+    <div class="bridge" role="img" aria-label="Как это выглядит в окне NetGuard 2: придержанная загрузка, остаток суточной квоты и программы с решениями">
+      <div class="banner">
+        <svg class="i"><use href="../assets/icons.svg#hourglass"/></svg>
+        <div class="grow"><b>Придержана updater.exe</b><small>качает на 1,2 МБ/с и ждёт вашего решения</small></div>
+        <span class="btn primary small" aria-hidden="true">Разрешить</span>
+      </div>
+      <div class="panel tank-panel">
+        <div>
+          <div class="panel-head"><svg class="i"><use href="../assets/icons.svg#tank"/></svg><h3>Сутки</h3></div>
+          <div class="left-big"><span class="num">181</span><span>МБ осталось</span></div>
+          <svg class="tank" viewBox="0 0 300 210" aria-hidden="true">
+            <defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sea)"/><stop offset="1" stop-color="var(--sea-deep)"/></linearGradient></defs>
+            <line class="grid-l" x1="0" y1="98" x2="250" y2="98"/>
+            <line class="grid-l" x1="0" y1="154" x2="250" y2="154"/>
+            <g class="rise">
+              <path class="water" d="M0 196 L40 192 L80 186 L110 182 L140 176 L156 170 L164 140 L172 112 L182 108 L205 104 L228 101 L250 98 L250 210 L0 210 Z"/>
+              <path class="surface" d="M0 196 L40 192 L80 186 L110 182 L140 176 L156 170 L164 140 L172 112 L182 108 L205 104 L228 101 L250 98"/>
+            </g>
+            <line class="limit" x1="0" y1="34" x2="250" y2="34"/>
+            <circle class="ring" cx="22" cy="34" r="8"/>
+            <text class="ax lim" x="254" y="38">500</text>
+            <text class="ax" x="254" y="102">319</text>
+            <text class="ax" x="254" y="158">160</text>
+          </svg>
+          <dl class="stats">
+            <div><dt>потрачено</dt><dd>319 МБ из 500</dd></div>
+            <div><dt>хватит на</dt><dd>2 ч 45 мин</dd></div>
+          </dl>
+        </div>
+        <div>
+          <div class="panel-head"><svg class="i"><use href="../assets/icons.svg#apps"/></svg><h3>Кто тратит</h3></div>
+          <ul class="who">
+            <li><span class="p">Windows Update <small>· BITS</small></span><span class="tag block">Запрещено</span></li>
+            <li><span class="p">Steam <small>· патчи</small></span><span class="tag block">Запрещено</span></li>
+            <li><span class="p">OneDrive</span><span class="tag warn">Норма 50 МБ</span></li>
+            <li><span class="p">Телеметрия</span><span class="tag block">Запрещено</span></li>
+            <li><span class="p">Discord <small>· голос</small></span><span class="tag allow">Разрешено</span></li>
+            <li><span class="p">Ваша игра</span><span class="tag allow">Игра</span></li>
+          </ul>
+        </div>
+      </div>
     </div>
   </div>
 </div>
@@ -57,128 +111,173 @@
 <section>
   <div class="wrap">
     <figure class="shot">
-      <img src="../img/01-dashboard.png" width="1440" height="900" alt="Дашборд NetGuard Marine: удержанная загрузка, расход в деньгах, график и активные процессы">
-      <figcaption>Дашборд: удержанная загрузка ждёт решения, расход в деньгах, график трафика и все программы в сети.</figcaption>
+      <img src="../img/ng2-overview-ru.png" width="1440" height="900" alt="Обзор NetGuard 2: придержанная загрузка, фоновый и необычный расход, остаток суток, скорость и программы в сети">
+      <figcaption><b>Обзор.</b> Придержанная загрузка ждёт решения, рядом остаток суток, скорость и все программы в сети.</figcaption>
     </figure>
   </div>
 </section>
 
 <section id="features">
   <div class="wrap">
-    <p class="eyebrow">Что умеет</p>
+    <p class="eyebrow"><svg class="i"><use href="../assets/icons.svg#sliders"/></svg>Возможности</p>
     <h2>У каждого мегабайта есть хозяин.</h2>
-    <p class="sub">NetGuard показывает, какая программа тратит трафик, и даёт решить до того, как деньги ушли.</p>
-    <div class="grid">
-      <div class="card">
-        <h3>Блок до загрузки</h3>
+    <p class="sub">NetGuard 2 показывает, кто тратит трафик, и даёт решить, пока деньги не ушли.</p>
+    <div class="cards">
+      <div class="panel card">
+        <h3><span class="ico"><svg class="i"><use href="../assets/icons.svg#windows"/></svg></span>Блок до загрузки</h3>
         <ul>
           <li>Windows Update, BITS, Delivery Optimization и телеметрия</li>
-          <li>Серверы патчей лаунчеров: игры и матчмейкинг работают</li>
+          <li>Серверы патчей лаунчеров: игры и матчи работают</li>
           <li>Домены обновлений: свой блок в <code>hosts</code></li>
         </ul>
       </div>
-      <div class="card">
-        <h3>Режимы</h3>
+      <div class="panel card">
+        <h3><span class="ico"><svg class="i"><use href="../assets/icons.svg#gauge"/></svg></span>Режимы</h3>
         <ul>
-          <li>Satellite Save: вся экономия одной кнопкой</li>
-          <li>Игровая изоляция: только игра и отмеченные программы</li>
-          <li>Белый список и Economy</li>
+          <li>Спутниковая экономия: всё сразу одной кнопкой</li>
+          <li>Игровая изоляция: сеть только игре и голосу</li>
+          <li>Только разрешённые и Economy</li>
         </ul>
       </div>
-      <div class="card">
-        <h3>Неожиданный расход</h3>
+      <div class="panel card">
+        <h3><span class="ico"><svg class="i"><use href="../assets/icons.svg#hourglass"/></svg></span>Неожиданный расход</h3>
         <ul>
-          <li>Крупные загрузки и всплески скорости ждут вашего решения</li>
-          <li>Заморозка программ по простою</li>
-          <li>Поиск фоновых утечек и аномалий</li>
+          <li>Всплески и большие загрузки ждут вашего решения</li>
+          <li>Фоновые программы и заморозка простоя</li>
+          <li>Предупреждение о необычном расходе</li>
         </ul>
       </div>
-      <div class="card">
-        <h3>Квоты и деньги</h3>
+      <div class="panel card">
+        <h3><span class="ico"><svg class="i"><use href="../assets/icons.svg#tank"/></svg></span>Квота и деньги</h3>
         <ul>
-          <li>Суточная квота с предупреждениями и отключением</li>
-          <li>Квоты и лимиты скорости для отдельных программ</li>
+          <li>Сутки как вода в цистерне: видно, на сколько хватит</li>
+          <li>Нормы и лимиты скорости для программ</li>
           <li>Расход в деньгах по вашему тарифу, история за 90 дней</li>
         </ul>
       </div>
-      <div class="card">
-        <h3>Сети и DNS</h3>
+      <div class="panel card">
+        <h3><span class="ico"><svg class="i"><use href="../assets/icons.svg#antenna"/></svg></span>Сети и DNS</h3>
         <ul>
-          <li>Профили: судно, порт, дом, точка доступа; переключаются сами</li>
-          <li>Оптимизатор DNS: тринадцать серверов, шифрование DNS</li>
-          <li>Аварийный сброс возвращает интернет одной кнопкой</li>
+          <li>Судно, порт, дом, телефон: у каждого вида свои настройки</li>
+          <li>Сеть узнаётся и переключается сама</li>
+          <li>13 серверов DNS, шифрование, Cloudflare WARP</li>
         </ul>
       </div>
-      <div class="card">
-        <h3>Честно</h3>
+      <div class="panel card hot">
+        <h3><span class="ico"><svg class="i"><use href="../assets/icons.svg#wifi"/></svg></span>Хотспот судна<span class="tag new">Новое</span></h3>
         <ul>
-          <li>Ключ проверяется на компьютере, телеметрии нет</li>
-          <li>Раз в сутки вопрос к GitHub об обновлении, около 10 КБ, отключается</li>
-          <li>Всё, что программа меняет, при удалении возвращается</li>
+          <li>Автовход по карточкам, следующая берётся сама</li>
+          <li>Расход по дням и отчёт для Navarino</li>
+          <li>Журнал сбросов и пропаданий сети</li>
         </ul>
       </div>
     </div>
+    <div class="honest">
+      <div class="panel"><svg class="i"><use href="../assets/icons.svg#lock"/></svg><div><b>Сам в сеть не ходит</b><span>Обновление проверяет кнопка. Телеметрии нет, ключ проверяется на компьютере.</span></div></div>
+      <div class="panel"><svg class="i"><use href="../assets/icons.svg#reset"/></svg><div><b>Всё возвращается</b><span>Кнопка «Вернуть интернет» снимает блоки сразу. Удаление возвращает всё, что программа меняла.</span></div></div>
+      <div class="panel"><svg class="i"><use href="../assets/icons.svg#down"/></svg><div><b>Лёгкий установщик</b><span>2,7 МБ: обновление через спутник скачивается быстро.</span></div></div>
+    </div>
+  </div>
+</section>
 
-    <div class="shots">
-      <figure class="shot"><img src="../img/02-processes.png" width="1440" height="900" loading="lazy" alt="Экран «Процессы и приоритеты»"><figcaption>Процессы и приоритеты: лимиты, квоты и QoS для каждой программы.</figcaption></figure>
-      <figure class="shot"><img src="../img/04-quota.png" width="1440" height="900" loading="lazy" alt="Экран «Квоты и стоимость»"><figcaption>Квоты и стоимость: суточный лимит и расход в деньгах.</figcaption></figure>
-      <figure class="shot"><img src="../img/06-hunter.png" width="1440" height="900" loading="lazy" alt="Экран «Охотник за обновлениями»"><figcaption>Охотник за обновлениями: задачи и службы, которые качают сами.</figcaption></figure>
+<section id="screens">
+  <div class="wrap">
+    <p class="eyebrow"><svg class="i"><use href="../assets/icons.svg#eye"/></svg>Экраны</p>
+    <h2>Ночью тёмное, днём светлое.</h2>
+    <p class="sub">Тёмная тема не слепит в каюте, светлая читается на солнце. Данные на снимках выдуманные.</p>
+    <div class="gallery" data-gallery>
+      <figure class="shot" data-tab="Программы" data-ico="apps"><img src="../img/ng2-programs-ru.png" width="1440" height="900" loading="lazy" alt="Экран «Программы»: правила, лимиты и расход каждой программы"><figcaption><b>Программы.</b> Правило, норма и лимит скорости у каждой программы.</figcaption></figure>
+      <figure class="shot" data-tab="История" data-ico="chart"><img src="../img/ng2-history-ru.png" width="1440" height="900" loading="lazy" alt="Экран «История»: расход по дням и по часам, самые большие потребители"><figcaption><b>История.</b> Расход по дням и по часам и кто съел больше всех.</figcaption></figure>
+      <figure class="shot" data-tab="Сети" data-ico="antenna"><img src="../img/ng2-networks-ru.png" width="1440" height="900" loading="lazy" alt="Экран «Сети»: виды сетей со своими настройками и запомненные сети"><figcaption><b>Сети.</b> Судно, порт, дом и телефон, у каждого вида своя квота и свои запреты.</figcaption></figure>
+      <figure class="shot" data-tab="Хотспот" data-ico="wifi"><img src="../img/ng2-hotspot-ru.png" width="1440" height="900" loading="lazy" alt="Экран «Хотспот»: вход на хотспот судна и карточки"><figcaption><b>Хотспот.</b> Вход на хотспот судна, остаток на карточках и следующая по очереди.</figcaption></figure>
+      <figure class="shot" data-tab="Днём" data-ico="sun"><img src="../img/ng2-day-ru.png" width="1440" height="900" loading="lazy" alt="Обзор NetGuard 2 в светлой теме"><figcaption><b>Днём.</b> Тот же обзор в светлой теме.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="move">
+  <div class="wrap">
+    <p class="eyebrow"><svg class="i"><use href="../assets/icons.svg#swap"/></svg>Переход с NetGuard Marine</p>
+    <h2>Обновление ставит NetGuard 2 вместо прежнего.</h2>
+    <p class="sub">NetGuard 2 написан заново на Rust, с новым окном. Настраивать его заново не нужно.</p>
+    <div class="move">
+      <div class="panel">
+        <ol class="steps">
+          <li><div><b>Проверьте обновление</b><span>В NetGuard Marine: <span class="path">О приложении → Проверить сейчас → Скачать и установить</span>.</span></div></li>
+          <li><div><b>Разрешите установку</b><span>Windows попросит права администратора. Сначала встанет NetGuard 2, потом удалится прежняя версия. Сорвётся установка, и прежняя версия включится снова.</span></div></li>
+          <li><div><b>Всё на месте</b><span>Правила, сети, история и купленные дни лицензии переедут сами.</span></div></li>
+        </ol>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><svg class="i"><use href="../assets/icons.svg#question"/></svg><h3>Если что-то не так</h3></div>
+        <p class="note">Кнопка обновления есть начиная с 1.7.8. Версия старше: скачайте установщик и запустите его один раз.</p>
+        <p class="note">Вернуться на старую версию: удалите NetGuard 2 и поставьте <a href="https://github.com/KirkRo/NetGuard-releases/releases/tag/v1.7.34">1.7.34</a>. Она подхватит свои настройки и лицензию.</p>
+      </div>
     </div>
   </div>
 </section>
 
 <section id="free">
   <div class="wrap">
-    <p class="eyebrow">Пробный период и бесплатный режим</p>
-    <h2>30 дней со всеми функциями, потом бесплатный режим или ключ.</h2>
-    <p class="sub">Пробный период начинается с первого запуска. После него программа работает в бесплатном режиме, остальное открывает ключ.</p>
-    <div class="table-scroll">
-      <table class="tiers">
-        <thead><tr><th>Без ключа</th><th>С ключом</th></tr></thead>
-        <tbody>
-          <tr><td>Мониторинг расхода</td><td>Режимы экономии: Satellite Save, игровая изоляция, белый список</td></tr>
-          <tr><td>Журнал блокировок</td><td>Защита от неожиданных загрузок</td></tr>
-          <tr><td>Ручная блокировка и разрешение</td><td>Суточные квоты программ</td></tr>
-          <tr><td>Лимит скорости программы</td><td>Приоритеты и Economy</td></tr>
-          <tr><td>Общая суточная квота</td><td>Охотник за обновлениями и экономия в браузере</td></tr>
-          <tr><td>Тип сети</td><td>Диагностика и здоровье правил</td></tr>
-          <tr><td>История за неделю</td><td>Расход в деньгах</td></tr>
-          <tr><td>Аварийный сброс</td><td>Профили сетей и автопереключение</td></tr>
-          <tr><td>Восстановление отключённых задач</td><td>История дольше недели</td></tr>
-          <tr><td>Выбор DNS-сервера и замер задержки</td><td>Шифрование DNS (DoH)</td></tr>
-        </tbody>
-      </table>
+    <p class="eyebrow"><svg class="i"><use href="../assets/icons.svg#key"/></svg>Пробный период и бесплатный режим</p>
+    <h2>30 дней открыто всё, потом бесплатно или с ключом.</h2>
+    <p class="sub">Пробный период начинается с первого запуска. После него программа продолжает работать, а ключ открывает остальное.</p>
+    <div class="tiers">
+      <div class="panel free">
+        <div class="panel-head"><svg class="i"><use href="../assets/icons.svg#check"/></svg><h3>Без ключа</h3></div>
+        <ul>
+          <li><svg class="i"><use href="../assets/icons.svg#check"/></svg>Расход по программам и общая квота на сутки</li>
+          <li><svg class="i"><use href="../assets/icons.svg#check"/></svg>Запрет и разрешение программ, лимит скорости</li>
+          <li><svg class="i"><use href="../assets/icons.svg#check"/></svg>История за 90 дней</li>
+          <li><svg class="i"><use href="../assets/icons.svg#check"/></svg>Поиск программ обновления, экономия в браузере</li>
+          <li><svg class="i"><use href="../assets/icons.svg#check"/></svg>Выбор DNS, замер и WARP</li>
+          <li><svg class="i"><use href="../assets/icons.svg#check"/></svg>Автовход на хотспот судна</li>
+          <li><svg class="i"><use href="../assets/icons.svg#check"/></svg>Оверлей поверх игры, «Вернуть интернет»</li>
+        </ul>
+      </div>
+      <div class="panel paid">
+        <div class="panel-head"><svg class="i"><use href="../assets/icons.svg#key"/></svg><h3>С ключом</h3></div>
+        <ul>
+          <li><svg class="i"><use href="../assets/icons.svg#key"/></svg>Режимы: спутниковая экономия, игровая изоляция, только разрешённые</li>
+          <li><svg class="i"><use href="../assets/icons.svg#key"/></svg>Economy</li>
+          <li><svg class="i"><use href="../assets/icons.svg#key"/></svg>Защиты от всплесков и больших загрузок</li>
+          <li><svg class="i"><use href="../assets/icons.svg#key"/></svg>Нормы программ на сутки и необычный расход</li>
+          <li><svg class="i"><use href="../assets/icons.svg#key"/></svg>Расход в деньгах</li>
+          <li><svg class="i"><use href="../assets/icons.svg#key"/></svg>Виды сетей, автопереключение, лимитное подключение Windows</li>
+          <li><svg class="i"><use href="../assets/icons.svg#key"/></svg>Шифрование DNS</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
 
 <section id="pricing">
   <div class="wrap">
-    <p class="eyebrow">Цены</p>
+    <p class="eyebrow"><svg class="i"><use href="../assets/icons.svg#coin"/></svg>Цены</p>
     <h2>Один ключ, один компьютер.</h2>
-    <p class="sub">Ключ, введённый до конца срока, прибавляет свой срок к оставшемуся. Переустановка программы оплаченные дни не отнимает.</p>
+    <p class="sub">Ключ, введённый до конца срока, прибавляет свой срок к оставшемуся. Переустановка оплаченные дни не отнимает. Ключи NetGuard Marine работают и в NetGuard 2.</p>
 
     <div class="plans">
-      <div class="plan" id="plan-3m">
+      <div class="panel plan" id="plan-3m">
         <h3>3 месяца</h3>
         <div class="price">$7.99</div>
         <div class="per">$2.66 в месяц</div>
         <a class="btn" data-buy="3m" data-price="$7.99" href="#pricing"><span data-label>Купить</span></a>
       </div>
-      <div class="plan" id="plan-6m">
+      <div class="panel plan" id="plan-6m">
         <h3>6 месяцев</h3>
         <div class="price">$13.99</div>
         <div class="per">$2.33 в месяц · <b>выгода 12%</b></div>
         <a class="btn" data-buy="6m" data-price="$13.99" href="#pricing"><span data-label>Купить</span></a>
       </div>
-      <div class="plan best" id="plan-12m">
-        <span class="badge">Выгоднее всего</span>
+      <div class="panel plan best" id="plan-12m">
+        <span class="tag new badge">Выгоднее всего</span>
         <h3>12 месяцев</h3>
         <div class="price">$22.99</div>
         <div class="per">$1.92 в месяц · <b>выгода 28%</b></div>
         <a class="btn primary" data-buy="12m" data-price="$22.99" href="#pricing"><span data-label>Купить</span></a>
       </div>
-      <div class="plan" id="plan-forever">
+      <div class="panel plan" id="plan-forever">
         <h3>Навсегда</h3>
         <div class="price">$54.99</div>
         <div class="per">один платёж, без срока</div>
@@ -196,30 +295,32 @@
 
 <section id="how">
   <div class="wrap">
-    <p class="eyebrow">Как проходит покупка</p>
+    <p class="eyebrow"><svg class="i"><use href="../assets/icons.svg#ticket"/></svg>Как проходит покупка</p>
     <h2>От оплаты до работающего ключа.</h2>
-    <ol class="steps">
-      <li><strong>Оплата</strong>Выберите срок и заплатите картой, Apple Pay, Google Pay или PayPal. Paddle пришлёт чек.</li>
-      <li><strong>Ключ</strong>Ключ придёт на почту, указанную при оплате. Ключи отправляются вручную, это может занять до 48 часов.</li>
-      <li><strong>Активация</strong>В программе откройте «Лицензия», вставьте ключ и нажмите «Активировать». Интернет для этого не нужен.</li>
-    </ol>
+    <div class="buy-steps">
+      <div class="panel"><div class="panel-head"><svg class="i"><use href="../assets/icons.svg#coin"/></svg><h3>Оплата</h3></div><p>Выберите срок и заплатите картой, Apple Pay, Google Pay или PayPal. Paddle пришлёт чек.</p></div>
+      <div class="panel"><div class="panel-head"><svg class="i"><use href="../assets/icons.svg#send"/></svg><h3>Ключ</h3></div><p>Ключ придёт на почту, указанную при оплате. Ключи отправляются вручную, это может занять до 48 часов.</p></div>
+      <div class="panel"><div class="panel-head"><svg class="i"><use href="../assets/icons.svg#key"/></svg><h3>Активация</h3></div><p>В программе: <span class="path">Настройки → Лицензия → Ввести ключ</span>, вставьте ключ и нажмите «Применить». Интернет не нужен.</p></div>
+    </div>
   </div>
 </section>
 
 <section id="faq">
   <div class="wrap">
-    <p class="eyebrow">Вопросы</p>
+    <p class="eyebrow"><svg class="i"><use href="../assets/icons.svg#question"/></svg>Вопросы</p>
     <h2>Перед покупкой.</h2>
-    <dl class="faq">
-      <dt>Программа сама ходит в интернет?</dt>
-      <dd>Только раз в сутки проверяет обновление, около 10 КБ, и это отключается. Ключ проверяется на вашем компьютере, телеметрии нет.</dd>
-      <dt>В Windows уже есть лимитное подключение. Зачем NetGuard?</dt>
-      <dd>Лимитное подключение Windows только подсказка: его слушают Windows Update и программы Microsoft, остальные обычно нет. NetGuard запрещает трафик по программам и считает мегабайты и деньги. На судовом интернете и телефоне он сам включает лимитное подключение Windows, а прежнее значение потом возвращает.</dd>
-      <dt>Можно перенести ключ на другой компьютер?</dt>
-      <dd>Ключ работает на одном компьютере. Если меняете компьютер, напишите в Telegram.</dd>
-      <dt>А если не подойдёт?</dt>
-      <dd>Попросите возврат в течение 30 дней после покупки. Подробности в <a href="../refund.html">правилах возврата</a>.</dd>
-    </dl>
+    <div class="faq">
+      <details class="panel"><summary><svg class="i"><use href="../assets/icons.svg#chev"/></svg>Программа сама ходит в интернет?</summary>
+        <p>Нет. Новую версию проверяет кнопка «Проверить» в «Настройки → О программе». Сеть нужна по вашей команде: замеру DNS, WARP, пингу в оверлее и автовходу на хотспот. Пока вы в сети хотспота, автовход раз в минуту проверяет, есть ли интернет. Ключ проверяется на компьютере, телеметрии нет.</p></details>
+      <details class="panel"><summary><svg class="i"><use href="../assets/icons.svg#chev"/></svg>У меня NetGuard Marine. Покупать ключ заново?</summary>
+        <p>Нет. При обновлении оставшиеся дни переезжают в NetGuard 2, а ключи NetGuard Marine подходят и к нему.</p></details>
+      <details class="panel"><summary><svg class="i"><use href="../assets/icons.svg#chev"/></svg>В Windows уже есть лимитное подключение. Зачем NetGuard?</summary>
+        <p>Лимитное подключение Windows только подсказка: его слушают Windows Update и программы Microsoft, остальные обычно нет. NetGuard запрещает трафик по программам и считает мегабайты и деньги. На судовом интернете и телефоне он сам включает лимитное подключение Windows, а прежнее значение потом возвращает.</p></details>
+      <details class="panel"><summary><svg class="i"><use href="../assets/icons.svg#chev"/></svg>Можно перенести ключ на другой компьютер?</summary>
+        <p>Ключ работает на одном компьютере. Если меняете компьютер, напишите в Telegram.</p></details>
+      <details class="panel"><summary><svg class="i"><use href="../assets/icons.svg#chev"/></svg>А если не подойдёт?</summary>
+        <p>Попросите возврат в течение 30 дней после покупки. Подробности в <a href="../refund.html">правилах возврата</a>.</p></details>
+    </div>
   </div>
 </section>
 </main>
@@ -230,13 +331,15 @@
       <a href="../terms.html">Условия продажи</a>
       <a href="../refund.html">Правила возврата</a>
       <a href="../privacy.html">Конфиденциальность</a>
+      <a href="https://github.com/KirkRo/NetGuard-releases/releases">Все выпуски</a>
       <a href="https://t.me/kirk_ro">Поддержка: Telegram @kirk_ro</a>
     </nav>
     <p class="mor">Заказы оформляет наш интернет-реселлер Paddle.com. Paddle.com является продавцом (Merchant of Record)
       по всем нашим заказам: принимает оплату, отвечает на вопросы покупателей и оформляет возвраты.</p>
-    <p>NetGuard Marine · независимая программа · документы на английском</p>
+    <p>NetGuard 2, прежде NetGuard Marine · независимая программа · документы на английском</p>
   </div>
 </footer>
+</div>
 
 <script src="../assets/shop.js"></script>
 <script src="../assets/site.js"></script>

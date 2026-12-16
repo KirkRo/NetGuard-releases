@@ -3,29 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Terms and conditions · NetGuard Marine</title>
+<title>Terms and conditions · NetGuard 2</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/site.css">
+<script src="assets/theme.js"></script>
 </head>
-<body>
+<body class="solo">
 <header class="top">
-  <div class="wrap">
-    <a class="brand" href="./">NetGuard Marine</a>
-    <nav class="nav" aria-label="Main">
-      <a href="./#pricing">Pricing</a>
-      <a href="refund.html">Refunds</a>
-      <a href="privacy.html">Privacy</a>
-    </nav>
-  </div>
+  <img class="mark" src="assets/logo.svg" alt="">
+  <a class="name" href="./">NetGuard 2</a>
+  <span class="grow"></span>
+  <a class="chip" href="./#pricing">Pricing</a>
+  <button class="icon-btn" type="button" data-theme-toggle aria-label="Theme: night or day"><svg class="i moon"><use href="assets/icons.svg#moon"/></svg><svg class="i sun"><use href="assets/icons.svg#sun"/></svg></button>
+  <a class="btn primary small" href="https://github.com/KirkRo/NetGuard-releases/releases/latest/download/NetGuardSetup.exe"><svg class="i"><use href="assets/icons.svg#down"/></svg>Download</a>
 </header>
 
 <main class="doc">
   <div class="wrap">
     <h1>Terms and conditions</h1>
-    <p class="updated">Last updated: 26 September 2026</p>
+    <p class="updated">Last updated: 16 December 2026</p>
 
     <h2>1. Who we are</h2>
-    <p>NetGuard Marine is Windows software developed and sold by its author, an independent
-      developer trading under the name NetGuard Marine ("we", "us"). Support: Telegram
+    <p>NetGuard 2, earlier released as NetGuard Marine, is Windows software developed and sold by its author,
+      an independent developer trading under the name NetGuard Marine ("we", "us"). Support: Telegram
       <a href="https://t.me/kirk_ro">@kirk_ro</a>.</p>
 
     <h2>2. Our reseller: Paddle</h2>
@@ -40,7 +40,7 @@
 
     <h2>3. The product</h2>
     <ul>
-      <li>NetGuard Marine controls internet traffic on a Windows 10 (1809 or later) or Windows 11 x64 computer.</li>
+      <li>NetGuard 2 controls internet traffic on a Windows 10 or Windows 11 x64 computer.</li>
       <li>The installer is free to download. After installation you get a 30-day trial with every feature,
         counted from the first launch.</li>
       <li>After the trial the program keeps working in free mode. A licence key unlocks the paid features
@@ -55,6 +55,7 @@
         on the computer, without going online.</li>
       <li>The key is for your own use. Do not publish, share or resell it.</li>
       <li>If you replace the computer, contact us and we will help move the licence.</li>
+      <li>Keys bought for NetGuard Marine work in NetGuard 2, and the update to NetGuard 2 moves the paid days over.</li>
     </ul>
 
     <h2>5. Delivery</h2>
@@ -64,17 +65,20 @@
 
     <h2>6. Updates</h2>
     <p>New versions are published free of charge on
-      <a href="https://github.com/KirkRo/NetGuard-releases/releases">GitHub</a>. The program checks for a new
-      version once a day; you can turn this off in its settings. An update keeps your licence, rules and settings.</p>
+      <a href="https://github.com/KirkRo/NetGuard-releases/releases">GitHub</a>. NetGuard 2 looks for a new
+      version when you press Check in its settings; NetGuard Marine 1.x checks once a day, which you can turn off.
+      An update keeps your licence, rules and settings, including the move from NetGuard Marine to NetGuard 2.</p>
 
     <h2>7. Refunds</h2>
     <p>You can ask for a refund within 30 days of purchase. See the <a href="refund.html">refund policy</a>.</p>
 
     <h2>8. Changes the program makes to Windows</h2>
-    <p>To control traffic, NetGuard sets Windows Filtering Platform filters, changes the start mode of some
-      Windows services, adds its own block to the <code>hosts</code> file, disables selected Task Scheduler
-      tasks and can change DNS settings. It records every such change and restores it when a mode is turned
-      off or the program is removed. The emergency reset button removes all blocks at once.</p>
+    <p>To control traffic, NetGuard sets Windows Filtering Platform filters and Windows QoS policies, changes
+      the start mode of some Windows services, adds its own block to the <code>hosts</code> file, disables
+      selected Task Scheduler tasks, can change DNS settings, can mark ship and phone networks as metered in
+      Windows and, to slow a program down, can load the WinDivert driver. It records every such change and
+      restores it when a mode is turned off or the program is removed. The Restore internet button removes all
+      blocks at once.</p>
 
     <h2>9. Warranty and liability</h2>
     <p>The software is provided "as is". To the extent the law allows, we give no warranty that it will meet
@@ -101,5 +105,6 @@
     </nav>
   </div>
 </footer>
+<script src="assets/site.js"></script>
 </body>
 </html>

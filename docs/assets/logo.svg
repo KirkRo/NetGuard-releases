@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="ngb-hull" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#243b4c"/><stop offset="1" stop-color="#0f1a22"/></linearGradient>
+    <linearGradient id="ngb-sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a8db0"/><stop offset="1" stop-color="#16475e"/></linearGradient>
+    <clipPath id="ngb-in"><path d="M128 16L224 48V118C224 180 186 222 128 242C70 222 32 180 32 118V48Z"/></clipPath>
+  </defs>
+  <path d="M128 16L224 48V118C224 180 186 222 128 242C70 222 32 180 32 118V48Z" fill="url(#ngb-hull)"/>
+  <path clip-path="url(#ngb-in)" fill="url(#ngb-sea)" d="M0 146q10.5 6.4 21 0t21 0t21 0t21 0t21 0t21 0t21 0t21 0t21 0t21 0t21 0t21 0t21 0V256H0Z"/>
+  <g fill="none" stroke="#e5a23c" stroke-width="11" stroke-linejoin="round">
+    <path d="M128 16L224 48V118C224 180 186 222 128 242C70 222 32 180 32 118V48Z"/>
+    <circle cx="128" cy="128" r="38"/>
+  </g>
+  <rect x="70" y="122.5" width="116" height="11" fill="#e5a23c"/>
+</svg>
