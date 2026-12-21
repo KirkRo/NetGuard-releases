@@ -28,7 +28,7 @@ window. Rules, networks, history and the licence move over on their own during t
 
 ## Installation
 
-1. Download `NetGuardSetup.exe` (2.7 MB) from the
+1. Download `NetGuardSetup.exe` (2.8 MB) from the
    [Releases](https://github.com/KirkRo/NetGuard-releases/releases/latest) page.
 2. Run it. Windows asks for administrator rights: traffic filters cannot be set without
    them.
@@ -40,15 +40,20 @@ window. Rules, networks, history and the licence move over on their own during t
 built into Windows 11 and arrives with Windows updates on Windows 10. If the window does
 not open, install the WebView2 Runtime from Microsoft.
 
-**Updates.** The program does not go online by itself. The Check button in Settings → About
-looks for a new version, and Download and install is next to it. You can also run a newer
-`NetGuardSetup.exe` over the old one. The licence, rules and settings are kept.
+**Updates.** When its window starts, NetGuard 2 asks GitHub once whether a new version is
+out (about 9 KB). If one is, a window offers Update or Skip. The start-up check is switched
+off in Settings → About, next to the Check and Download and install buttons.
+Updating from the window closes NetGuard 2 by itself, and the hotspot login saves its last
+balances first. The installer itself saves an encrypted copy of cards,
+settings and usage history in `%LOCALAPPDATA%\NetGuard2\Backups`. You can also run a
+newer `NetGuardSetup.exe` over the old one. The licence, rules and settings are kept.
 
 **Removal:** Settings → Apps in Windows, or `uninstall.exe` in the installation folder.
 Removal lifts the filters and QoS policies, cleans its own block out of `hosts`, and puts
 back Windows services, scheduled tasks, browser settings, the Windows metered connection
 and DNS. It unloads the WinDivert driver. Data and the licence in `C:\ProgramData\NetGuard2`
-stay, so paid days survive a reinstall.
+stay, so paid days survive a reinstall. Backups in `%LOCALAPPDATA%\NetGuard2\Backups` stay
+too; delete that folder to erase them.
 
 ## Upgrading from NetGuard Marine
 
@@ -150,8 +155,9 @@ The same command is in Support, with a Copy button.
 
 ## Security
 
-- **It does not go online by itself.** No key check online, no telemetry. The network is
-  used when you press a button: update check, DNS measurement, WARP. The overlay pings
+- **No telemetry.** The key is checked on the computer. The network is used when you press
+  a button: update check, DNS measurement, WARP. By itself the program goes online once when
+  its window starts, to learn about a new version; this is switched off in About. The overlay pings
   while it is shown with its ping line on. The hotspot login talks to the hotspot's login
   page and, while you are on that network, checks once a minute that the internet works.
   Telegram notices go only to your own bot, and only if you set one.

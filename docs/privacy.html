@@ -21,7 +21,7 @@
 <main class="doc">
   <div class="wrap">
     <h1>Privacy policy</h1>
-    <p class="updated">Last updated: 16 December 2026</p>
+    <p class="updated">Last updated: 21 December 2026</p>
 
     <p>This policy covers this website, purchases of NetGuard keys and the NetGuard 2 program, including its
       earlier versions released as NetGuard Marine.
@@ -64,9 +64,10 @@
       <li><strong>Traffic data stays on the computer.</strong> To do its job the program sees which programs
         use the network, how much traffic they spend and which addresses they connect to. The usage history
         (90 days) is kept in <code>%ProgramData%\NetGuard2</code>.</li>
-      <li><strong>When the program goes online.</strong> NetGuard 2 does not check for updates by itself: it
-        asks GitHub (github.com) when you press Check in Settings, About, and downloads an update when you
-        press the button for it. It measures DNS, connects Cloudflare WARP through your own Cloudflare app or
+      <li><strong>When the program goes online.</strong> When its window starts, NetGuard 2 asks GitHub
+        (github.com) once whether a new version is out, about 9 KB; if the network is not up yet, it tries
+        again up to two more times. You can switch this off in Settings, About ("Check at launch"). It also
+        asks when you press Check there, and downloads an update only when you press the button for it. It measures DNS, connects Cloudflare WARP through your own Cloudflare app or
         opens a web page only when you press the button for it. The overlay pings a game server only while the
         overlay is shown with its ping line turned on.</li>
       <li><strong>Ship hotspot login.</strong> If you use it, your hotspot cards are kept in
@@ -74,6 +75,11 @@
         only to the hotspot's own login page. While you are online through the hotspot, the program checks once
         a minute that the internet works, with one small request to <code>www.msftconnecttest.com</code>, the
         address Windows itself uses for this. If you enter your own Telegram bot, hotspot notices go to that bot.</li>
+      <li><strong>Backups.</strong> Before an update replaces the program, the installer saves an encrypted
+        copy of your hotspot cards, settings and usage history in
+        <code>%LOCALAPPDATA%\NetGuard2\Backups</code> on this computer. Only the same Windows account can
+        decrypt it. You can also make a copy yourself in Support. Copies never leave the computer. Removing
+        NetGuard 2 leaves them in place; delete that folder to erase them.</li>
       <li><strong>Earlier versions (NetGuard Marine 1.x).</strong> NetGuard Marine keeps the fingerprint in
         <code>%ProgramData%\NetGuard\licence.dat</code> and <code>HKLM\SOFTWARE\NetGuard</code>; the command
         <code>NetGuard.exe --forget-licence</code> erases it. Once a day it asks GitHub whether a new version is
