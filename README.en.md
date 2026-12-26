@@ -78,6 +78,8 @@ keeps working for free, and a key unlocks the rest.
 | Without a key | With a key |
 |---|---|
 | Usage by program and an overall daily quota | Modes: satellite saving, game isolation, allowed only |
+| Data package: a daily allowance from what is left and the last day | Call home |
+| Why it is slow: a check at the press of a button | While in port: download what was put off |
 | Blocking and allowing programs, speed limits | Economy |
 | 90 days of history | Protection from bursts and large downloads |
 | Update program finder, browser saving | Daily allowances per program, unusual use |
@@ -98,6 +100,14 @@ Licence → Enter a key, paste it and press Apply. No internet is needed.
   domains go into NetGuard's own block in `hosts`.
 - **Modes.** Satellite saving with one button, game isolation (network for the game and
   voice only), allowed only, Economy, no CDN downloads, no Windows updates.
+- **Call home.** During a call only the programs you choose stay online, the rest waits.
+  When the time is up, everything comes back by itself.
+- **Data package.** Enter what is left and the last day: the program works out the allowance
+  for today and again tomorrow. Each network has its own package.
+- **While in port.** At sea the program remembers what saving stopped. In a Port or Home
+  network it offers to download it.
+- **Why it is slow.** A check at the press of a button, about 5 KB: Wi-Fi, a program, DNS,
+  the hotspot login, a busy line or normal satellite delay.
 - **Unexpected use.** Bursts and large downloads are held until you decide. Background
   programs are shown apart, idle ones can be frozen, and the program warns about unusual
   use.
@@ -156,7 +166,7 @@ The same command is in Support, with a Copy button.
 ## Security
 
 - **No telemetry.** The key is checked on the computer. The network is used when you press
-  a button: update check, DNS measurement, WARP. By itself the program goes online once when
+  a button: update check, DNS measurement, Why it is slow, WARP. By itself the program goes online once when
   its window starts, to learn about a new version; this is switched off in About. The overlay pings
   while it is shown with its ping line on. The hotspot login talks to the hotspot's login
   page and, while you are on that network, checks once a minute that the internet works.
